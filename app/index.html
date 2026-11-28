@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — 32 real deals, checked 27 Nov 2026</title>
+<meta name="description" content="A Black Friday deal finder with 32 real deals at Amazon, Walmart, Best Buy and Target. Every price checked 27 Nov 2026, 06:45 UTC, with an honest verdict on each deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday Week &middot; 27 Nov 2026</p>
+    <h1>Black Friday Deal Finder</h1>
+    <p class="tagline">32 real deals, checked deal by deal at the store named — with an honest verdict on whether each one is really a deal.</p>
+    <p class="checked-line">Every price checked <strong>27 Nov 2026, 06:45 UTC</strong> &middot; Amazon &middot; Walmart &middot; Best Buy &middot; Target</p>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="top-picks" aria-label="Top picks">
+    <h2>Top picks — new lows</h2>
+    <p class="section-note">The three lowest prices ever seen on this board, checked today.</p>
+    <div class="pick-row" id="topPicks"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <input id="searchBox" type="search" placeholder="Search a product or store — try “AirPods”, “OLED” or “Target”…" aria-label="Search deals" autocomplete="off">
+    <div class="filter-group" id="categoryChips" aria-label="Filter by category"></div>
+    <div class="filter-row">
+      <div class="filter-group" id="storeChips" aria-label="Filter by store"></div>
+      <div class="filter-group" id="discountChips" aria-label="Filter by discount"></div>
+      <label class="sort-label">Sort
+        <select id="sortSelect" aria-label="Sort deals">
+          <option value="discount">Best discount first</option>
+          <option value="saving">Biggest $ saving</option>
+          <option value="price">Lowest price</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="result-count" id="resultCount" aria-live="polite"></p>
+  <section class="deal-grid" id="dealGrid" aria-label="Deals"></section>
+  <p class="empty-note" id="emptyNote" hidden>No deals match that search or filter. Try clearing a chip or typing less.</p>
+</main>
+
+<footer>
+  <h2>How these prices were checked</h2>
+  <p>Every price was checked on 27 Nov 2026 at the store named or in a deals source naming that store. Each card shows the source and the one-line evidence behind its verdict — NEW LOW means the lowest price ever seen for that product, STRONG means a genuinely good price near its best, ROUTINE means a real discount that is ordinary, not a steal. Prices move — check at checkout.</p>
+  <p class="footer-note">Deal links open a search for the exact product on that store’s own site.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
